@@ -1,0 +1,19 @@
+# Geçici dosyalar
+notebooks_content.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook checkpoint
+.ipynb_checkpoints/
+
+# Model ağırlıkları (büyük dosyalar)
+*.pth
+*.pt
+*.h5
+
+# Ortam
+.env
+venv/
